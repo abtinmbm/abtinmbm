@@ -13,7 +13,7 @@ Hey, I'm Abtin, a first-year Computer Engineering student at the University of W
 
 ## Shipped
 
-🔊 **[Andon](https://github.com/abtinmbm/andon)** · A Pico 2 acoustic fault detector that cut fan power in all ten intake-obstruction trials, all ten blade-imbalance trials, and after all eight completed underspeed switches in a filmed run.
+🔊 **[Andon](https://abtinmbm.github.io/projects/andon/)** · A Pico 2 acoustic fault detector that cut a fan's power in 10/10 intake-obstruction and 10/10 blade-imbalance trials; underspeed was weaker (2/10 formal, 8/8 in a later filmed run).
 
 🛩️ **[Image Stitcher](https://github.com/UWARG/autonomy-monorepo/pull/215)** for the Waterloo Aerial Robotics Group: it merges photos arriving out of order from several drones into one GPS-referenced map. Merged into the team's main branch after four rounds of review. In simulation, photos line up to 4.0–8.3 cm on average, and the map lands closer to its true position than the GPS error itself.
 
