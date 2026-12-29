@@ -9,7 +9,7 @@ Hey, I'm Abtin, a first-year Computer Engineering student at the University of W
 
 ## Right now
 
-**[Daruma](https://github.com/abtinmbm/daruma)** · A two-wheeled self-balancing robot on an ESP32-S3, which I'm building now. The C balance controller is written and tested in simulation, and the wheel encoders and motion sensor work on the bench. I've finished the build and next is getting it to balance.
+**[Daruma](https://github.com/abtinmbm/daruma)** · A two-wheeled self-balancing robot on an ESP32-S3, which I'm building now. The C balance controller is written and tested in simulation, and the wheel encoders and motion sensor work. The robot is assembled and both motors have run in short tests. Next is getting it to balance.
 
 ## Projects
 
